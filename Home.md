@@ -6,6 +6,7 @@ It's probably important to note that this is not designed for longevity. I could
 
 
 # The Finished Product
+Click the image for a video demo!
 
 [![](https://github.com/jackdevonshire/Button-Box/blob/main/resources/img/production/box_final.jpg)](https://www.youtube.com/watch?v=0F-DfAic39k)
 
