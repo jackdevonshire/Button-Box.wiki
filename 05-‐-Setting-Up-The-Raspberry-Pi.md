@@ -33,3 +33,9 @@ Restart=on-abort
 WantedBy=multi-user.target
 ```
 4. Now press CTRL+X then Y then ENTER
+
+Some Basic Commands for services:
+* Start Service `sudo systemctl start buttonbox`
+* Stop Service `sudo systemctl stop buttonbox`
+* Restart Service `sudo systemctl restart buttonbox`
+* Disable Service `sudo systemctl disable buttonbox`
