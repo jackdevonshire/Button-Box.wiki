@@ -39,3 +39,9 @@ Some Basic Commands for services:
 * Stop Service `sudo systemctl stop buttonbox`
 * Restart Service `sudo systemctl restart buttonbox`
 * Disable Service `sudo systemctl disable buttonbox`
+
+## Quick Test
+
+Now try to run the `client/main.py` Python program in the Thonny Program Editor to check for any last minute issues. You will probably get an error to do with the hostname not being setup, but we will fix that later. At the very least, we expect the screen to at-least quickly flask with the text "Setting Up" or something along those lines. Any text on the screen means we're on the right track.
+
+Restart the Raspberry Pi with no HDMI connected and again check for text showing on the screen, if something does flash up, we're all good to move on.
