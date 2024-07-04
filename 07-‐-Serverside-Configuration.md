@@ -83,10 +83,71 @@ The "Mode" type specifies that a button should switch the button box to using a 
 	"Off": null
 },
 ```
+### Type - Keybind
+
+This is probably going to be the most used button type, but it allows mapping a button on the button box to a specific key press (pending support for multiple key presses)
+
+Keypresses can be set to be held for as long or as short as you want. The following is an example of a basic button press (in this example we press the X button to set the thrust of a rocket in KSP to the minimum value)
+```
+{
+	"Reference": "BTN_4",
+	"On": {
+		"Type": "Keybind",
+		"Action": "x",
+		"ActionDuration": 0.5,
+		"ScreenMessage": [
+			"",
+			"THRUST",
+			"Minimum",
+			""
+		],
+		"ScreenDuration": 2,
+		"Requirements": []
+	},
+	"Off": null
+},
+```
+
+In the above example, we can see that the `ActionDuration` is set to 0.5, so the keypress will be held down for 0.5 seconds and then released.
+
+As another example, let's say that "shift" is the push to talk button in a specific game. We can map a button or a switch for this
+```
+{
+	"Reference": "BTN_6",
+	"On": {
+		"Type": "Keybind",
+		"Action": "shift",
+		"ActionDuration": null,
+		"ScreenMessage": [
+			"",
+			"Talking",
+			"",
+			""
+		],
+		"ScreenDuration": null,
+		"Requirements": []
+	},
+	"Off": {
+		"Type": "Keybind",
+		"Action": "shift",
+		"ActionDuration": 0,
+		"ScreenMessage": [
+			"",
+			"Stopped Talking",
+			"",
+			""
+		],
+		"ScreenDuration": 2,
+		"Requirements": []
+	}
+}
+```
+
+EXMPLAIN MORE ABOUT HOW THIS WORKS FOR A SWITCH OR A BUTTON, AND THE ACTIONDURATION 0 CANCELLING, NULL HOLDING FOREVER
+
 
 ### Type - Method
-### Type - Keybind
 ### Requirements
 How reqs work etc etc
-### Screen Messages
+### Screen Message Display Times
 Keeping on forever until flipped off etc etc
