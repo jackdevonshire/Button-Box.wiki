@@ -19,3 +19,11 @@ Drill four 14mm holes close to the edges of the rectangle LCD on the provided te
 
 At this point you will want to drill four 4mm holes to hold the LCD screen in place. Underneath the lid of the wooden box you have drilled into, hold the LCD screen into place and make four markings where the LCD screen has screw holes in.
 ![](https://github.com/jackdevonshire/Button-Box/blob/main/resources/img/production/lcd_drill_marking_1.jpg)
+
+Drill out these holes with a **4mm** drill bit. Once this is done, get your 4 M4 screws and bolts and you can attach the LCD screen like this
+![](https://github.com/jackdevonshire/Button-Box/blob/main/resources/img/production/lcd_attachment.jpg)
+
+## Attach Buttons And Switches
+
+Finally you can attach the buttons and switches to the lid of the wooden box. Simply put them in the holes they fit in, and screw them in using the provided attachments. Once finished the back of the wooden panel should look like this:
+![](https://github.com/jackdevonshire/Button-Box/blob/main/resources/img/production/back_no_wiring.jpg)
