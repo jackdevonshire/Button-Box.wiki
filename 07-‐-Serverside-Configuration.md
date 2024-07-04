@@ -39,17 +39,22 @@ We don't want the button box to just be able to work in one setting, we may want
 
 We can add a new configuration by just adding it to the `Configurations` list in the JSON file, like so:
 ```
-		{
-			"Id": 2,
-			"Description": "Second Configuration",
-			"DefaultScreenMessage": [
-				"---",
-				"Current Config:",
-				"Second Configuration",
-				"---"
-			],
-			"Buttons": []
-		}
+{
+	"Id": 1,
+	"Description": "Main Configuration",
+	"DefaultScreenMessage": [
+		"---",
+		"Current Config:",
+		"Main",
+		"---"
+	],
+	"Buttons": []
+}
 ```
 
 It's important that configuration Id's are unique! In the above example you will see that we also have a default screen message, which is the default message that shows on the button box LCD screen when in that configuration.
+
+## Setting Up Buttons
+### Mode
+### Method
+### Keybind
