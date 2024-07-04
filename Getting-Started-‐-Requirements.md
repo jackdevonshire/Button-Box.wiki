@@ -23,3 +23,17 @@ Really we just need 4 M4 nuts and bolts for holding the screen in place, this ki
 * Screwdriver
 * Drill with 14mm and 16mm drill bits
 * Small cutting saw
+
+# Total Cost
+This project excluding tools will set you back around **£100**
+
+## Reducing This
+* Settling for a Raspberry Pi Pico (with WIFI and Headers) will save you around £21
+* Assuming you already have 4 M4 nuts and bolts lying around, you will save £4.79
+* Assuming you already have breadboard wires, you will save £5.99
+
+**New Total: £68.22**
+
+You can also use AliExpress to get all of the buttons and switches (not just the protected ones)
+* Make sure the switches have a 14mm cutting diameter
+* Make sure the buttons are 16mm
