@@ -56,8 +56,12 @@ It's important that configuration Id's are unique! In the above example you will
 
 ## Setting Up Buttons
 
-General Layout - TABLE
+Each button configuration follows 
 
-### Mode
-### Method
-### Keybind
+### Type - Mode
+### Type - Method
+### Type - Keybind
+### Requirements
+How reqs work etc etc
+### Screen Messages
+Keeping on forever until flipped off etc etc
