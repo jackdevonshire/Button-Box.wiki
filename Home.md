@@ -7,7 +7,7 @@ It's probably important to note that this is not designed for longevity. I could
 
 # The Finished Product
 
-![](https://github.com/jackdevonshire/Button-Box/blob/main/resources/img/production/box_final.jpg)
+[![](https://github.com/jackdevonshire/Button-Box/blob/main/resources/img/production/box_final.jpg)](https://www.youtube.com/watch?v=0F-DfAic39k)
 
 I got a custom metal panel laser cut for my project, but you will most likely just be left with the wooden box with switch cut-outs (which is much, much easier because you will just need a 14mm and 16mm drill bit, and a small saw to cut out the LCD square).
 
