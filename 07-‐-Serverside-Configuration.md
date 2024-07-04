@@ -65,11 +65,24 @@ Each button configuration follows a pretty standard format
 },
 ```
 
-We have the button reference which should match the same button reference in the client configuration, then we have an On and Off field, corrosponding to what to do when the button is switched on / off.
+We have the button reference which should match the same button reference in the client configuration, then we have an On and Off field, corresponding to what to do when the button is switched on / off.
 
+Below we have examples of the different button action types and what you can do with them.
 
 ### Type - Mode
-The 
+
+The "Mode" type specifies that a button should switch the button box to using a different configuration, this loops through all of the available configurations in the main JSON config for the server. E.g. we may switch from "Main Configuration" to "KSP Game" to "Teams Meeting" to make buttons do different things. Here is an example where when BTN_1 is pressed, the mode is changed.
+
+```
+{
+	"Reference": "BTN_1",
+	"On": {
+		"Type": "Mode",
+		"Requirements": []
+	},
+	"Off": null
+},
+```
 
 ### Type - Method
 ### Type - Keybind
