@@ -142,9 +142,9 @@ As another example, let's say that "shift" is the push to talk button in a speci
 	}
 }
 ```
+Here we can see that when we press the button, or turn on the switch the "shift" button is activated with the `ActionDuration` set to null. When the `ActionDuration` is null, the action is performed indefinitely until it is cancelled, so the key is held down. The same concept applies to `ScreenDuration` which we will go through later.
 
-EXMPLAIN MORE ABOUT HOW THIS WORKS FOR A SWITCH OR A BUTTON, AND THE ACTIONDURATION 0 CANCELLING, NULL HOLDING FOREVER
-
+To stop the action, when the button is depressed or the switch is flicked back off, the `ActionDuration` for the same key "shift" is set to zero, so that cancels the key press. Essentially `null` means "do something indefinitely" and `0` means "stop doing something" in the context of this configuration.
 
 ### Type - Method
 ### Requirements
