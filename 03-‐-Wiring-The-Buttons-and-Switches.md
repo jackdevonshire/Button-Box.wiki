@@ -16,4 +16,6 @@ We will need one ground wire for each of the following groups:
 * The four protected switches
 * The five bottom switches
 
-We will go over how these wires connect to the RaspberryPi GPIO pins in the next article
+I know the above diagram is messy, but try and use it as a rough guide along with these instructions to check whether you have wired everything correctly. 
+
+We will go over how these wires connect to the Raspberry Pi GPIO pins in the next article
