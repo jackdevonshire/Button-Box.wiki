@@ -32,3 +32,4 @@ Restart=on-abort
 [Install]
 WantedBy=multi-user.target
 ```
+4. Now press CTRL+X then Y then ENTER
