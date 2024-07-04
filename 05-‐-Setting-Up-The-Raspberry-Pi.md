@@ -48,4 +48,4 @@ Restart the Raspberry Pi with no HDMI connected and again check for text showing
 
 ## LCD Not Showing Anything?
 
-Try following along with the next WIKI page anyway, it may be because we haven't fully configured the client yet.
+Try following along with the next wiki page anyway, it may be because we haven't fully configured the client yet.
