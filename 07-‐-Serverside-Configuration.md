@@ -3,7 +3,7 @@
 I've designed this to be as customisable as possible, which unfortunately sacrifices the simplicity of the configuration a bit, it should hopefully still be pretty reasonable to get the button box setup and working how you want it to.
 
 Here's how the configuration generally looks
-```
+```json
 {
 	"AuthenticationToken": "TEST",
 	"Configurations": [
@@ -38,7 +38,7 @@ First let's double check that the `AuthenticationToken` matches the `AUTH_TOKEN`
 We don't want the button box to just be able to work in one setting, we may want the buttons to do different things if we are in a teams meeting, or control different aspects of different games - notably I created this to control rockets on Kerbal Space Program.
 
 We can add a new configuration by just adding it to the `Configurations` list in the JSON file, like so:
-```
+```json
 {
 	"Id": 1,
 	"Description": "Main Configuration",
@@ -57,7 +57,7 @@ It's important that configuration Id's are unique! In the above example you will
 ## Setting Up Buttons
 
 Each button configuration follows a pretty standard format
-```
+```json
 {
 	"Reference": "BTN_1",
 	"On": null,
@@ -73,7 +73,7 @@ Below we have examples of the different button action types and what you can do 
 
 The "Mode" type specifies that a button should switch the button box to using a different configuration, this loops through all of the available configurations in the main JSON config for the server. E.g. we may switch from "Main Configuration" to "KSP Game" to "Teams Meeting" to make buttons do different things. Here is an example where when BTN_1 is pressed, the mode is changed.
 
-```
+```json
 {
 	"Reference": "BTN_1",
 	"On": {
@@ -88,7 +88,7 @@ The "Mode" type specifies that a button should switch the button box to using a 
 This is probably going to be the most used button type, but it allows mapping a button on the button box to a specific key press (pending support for multiple key presses)
 
 Keypresses can be set to be held for as long or as short as you want. The following is an example of a basic button press (in this example we press the X button to set the thrust of a rocket in KSP to the minimum value)
-```
+```json
 {
 	"Reference": "BTN_4",
 	"On": {
@@ -111,7 +111,7 @@ Keypresses can be set to be held for as long or as short as you want. The follow
 In the above example, we can see that the `ActionDuration` is set to 0.5, so the keypress will be held down for 0.5 seconds and then released.
 
 As another example, let's say that "shift" is the push to talk button in a specific game. We can map a button or a switch for this
-```
+```json
 {
 	"Reference": "BTN_6",
 	"On": {
@@ -149,7 +149,7 @@ To stop the action, when the button is depressed or the switch is flicked back o
 ### Type - Method
 
 The "Method" button `Type` is the most complex of them. This allows you to create custom methods in Python, allowing you to run custom scripts or programs with the press of a button. It is a bit hard to explain in a wiki, but the source has a pretty good example of this button type. If we look at the example configuration
-```
+```json
 {
 	"Reference": "BTN_2",
 	"On": null,
@@ -172,7 +172,7 @@ When `ScreenDuration` is set to `null`, it will display on the screen indefinite
 
 ### Custom Requirements
 You will have noticed in the above example that each button has a `Requirements` field, usually this will be an empty list, but we can add requirements for a button to be activated. Here is an example for an abort mission button in Kerbal Space Program
-```
+```json
 {
 	"ButtonReference": "PROTECTED_3",
 	"RequiredState": "On",
@@ -187,7 +187,7 @@ You will have noticed in the above example that each button has a `Requirements`
 Deciphering this, the requirement is saying that the `PROTECTED_3` button must be in the `On` state to trigger the specific action, otherwise we display the `ErrorMessage` for 2 seconds.
 
 Here is a full example for the above requirement, where we can see the button for arming the abort mode, and then the button for actually aborting the mission
-```
+```json
 {	
 	"Reference": "PROTECTED_3",
 	"On": {
