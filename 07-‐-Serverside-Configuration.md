@@ -56,9 +56,21 @@ It's important that configuration Id's are unique! In the above example you will
 
 ## Setting Up Buttons
 
-Each button configuration follows 
+Each button configuration follows a pretty standard format
+```
+{
+	"Reference": "BTN_1",
+	"On": null,
+	"Off": null
+},
+```
+
+We have the button reference which should match the same button reference in the client configuration, then we have an On and Off field, corrosponding to what to do when the button is switched on / off.
+
 
 ### Type - Mode
+The 
+
 ### Type - Method
 ### Type - Keybind
 ### Requirements
