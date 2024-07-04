@@ -166,6 +166,91 @@ We can see that inside [this source file](https://github.com/jackdevonshire/Butt
 **Note:** When you want a user script to return a display message, it should always be in the "Off" action of a button configuration, this is because if it is in the "On" action, the message it returns will immediately be overridden with the default message when the "Off" action is triggered.
 
 ### Requirements
-How reqs work etc etc
+You will have noticed in the above example that each button has a `Requirements` field, usually this will be an empty list, but we can add requirements for a button to be activated. Here is an example for an abort mission button in Kerbal Space Program
+```
+{
+	"ButtonReference": "PROTECTED_3",
+	"RequiredState": "On",
+	"ErrorMessage": [
+		"",
+		"Error",
+		"Abort Unarmed",
+		""
+	]
+}
+```
+Deciphering this, the requirement is saying that the `PROTECTED_3` button must be in the `On` state to trigger the specific action, otherwise we display the `ErrorMessage` for 2 seconds.
+
+Here is a full example for the above requirement, where we can see the button for arming the abort mode, and then the button for actually aborting the mission
+```
+{	
+	"Reference": "PROTECTED_3",
+	"On": {
+		"Type": "Keybind",
+		"Action": "",
+		"ActionDuration": 0.5,
+		"ScreenMessage": [
+			"----",
+			"ABORT",
+			"ARMED",
+			"----"
+		],
+		"ScreenDuration": null,
+		"Requirements": []
+	},
+	"Off": {
+		"Type": "Keybind",
+		"Action": "",
+		"ActionDuration": 0,
+		"ScreenMessage": [
+			"----",
+			"ABORT",
+			"ARMED",
+			"----"
+		],
+		"ScreenDuration": 0,
+		"Requirements": []
+	}
+},
+{
+	"Reference": "PROTECTED_4",
+	"On": {
+		"Type": "Keybind",
+		"Action": "1",
+		"ActionDuration": 0.5,
+		"ScreenMessage": [
+			"============",
+			"DANGER",
+			"ABORTING",
+			"============"
+		],
+		"ScreenDuration": null,
+		"Requirements": [
+			{
+				"ButtonReference": "PROTECTED_3",
+				"RequiredState": "On",
+				"ErrorMessage": ["", "Error", "Abort Unarmed", ""]
+			}
+		]
+	},
+	"Off": {
+		"Type": "Keybind",
+		"Action": "1",
+		"ActionDuration": 0,
+		"ScreenMessage": [
+			"DANGER",
+			"ABORTING",
+			"ABORTING",
+			"DANGER"
+		],
+		"ScreenDuration": 0,
+		"Requirements": []
+	}
+}
+```
+
+
+
+
 ### Screen Message Display Times
 Keeping on forever until flipped off etc etc
