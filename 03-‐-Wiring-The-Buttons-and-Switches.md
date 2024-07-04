@@ -6,5 +6,14 @@ My wiring ended up looking like this, but yours will probably look a lot cleaner
 
 ![](https://github.com/jackdevonshire/Button-Box/blob/main/resources/img/production/back_wiring.jpg)
 
-At this point we are not wiring anything up to the Raspberry Pi, don't worry about that yet.
+## Grouping The Buttons / Switches
 
+Each individual button / switch will need to have a breadboard wire connected to it individually, which will hook into the Raspberry Pi GPIO pins (we will go over in detail later), but we will also need ground wires. The raspberry pi doesn't have enough ground pins for 19 switches / buttons so we will group the buttons and switches up four the ground wire.
+
+We will need one ground wire for each of the following groups:
+* The top 5 buttons (that are level with the LCD screen)
+* The middle 5 buttons
+* The four protected switches
+* The five bottom switches
+
+We will go over how these wires connect to the RaspberryPi GPIO pins in the next article
