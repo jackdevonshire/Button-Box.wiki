@@ -32,3 +32,24 @@ Here's how the configuration generally looks
 ```
 
 First let's double check that the `AuthenticationToken` matches the `AUTH_TOKEN` of the client configuration we setup earlier, if these don't match, the button box won' work.
+
+## Setting Up A Configuration
+
+We don't want the button box to just be able to work in one setting, we may want the buttons to do different things if we are in a teams meeting, or control different aspects of different games - notably I created this to control rockets on Kerbal Space Program.
+
+We can add a new configuration by just adding it to the `Configurations` list in the JSON file, like so:
+```
+		{
+			"Id": 2,
+			"Description": "Second Configuration",
+			"DefaultScreenMessage": [
+				"---",
+				"Current Config:",
+				"Second Configuration",
+				"---"
+			],
+			"Buttons": []
+		}
+```
+
+It's important that configuration Id's are unique! In the above example you will see that we also have a default screen message, which is the default message that shows on the button box LCD screen when in that configuration.
