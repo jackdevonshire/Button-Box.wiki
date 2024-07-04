@@ -21,7 +21,7 @@ Really we just need 4 M4 nuts and bolts for holding the screen in place, this ki
 
 ## Tools
 * Screwdriver
-* Drill with 14mm and 16mm drill bits
+* Drill with 4mm, 14mm and 16mm drill bits
 * Small cutting saw
 
 # Total Cost
