@@ -3,7 +3,7 @@
 The client configuration is pretty simple, and will need to be setup for the Button Box to work properly. Log back into the Raspberry Pi for this step, hopefully this will be the last time you need to connect a keyboard and monitor to the Raspberry Pi.
 
 # Config Example
-```
+```py
 from gpiozero import Button
 
 # The Local IP Address of the machine hosting the Python Flask Server
