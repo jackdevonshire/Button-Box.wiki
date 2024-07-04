@@ -19,7 +19,7 @@ This is probably the second most complex part of the project. I've followed hund
 1. Open a terminal and make sure you can run your python script, the command should look like `python3 home/USERNAME/Desktop/client/main.py`
 2. Now in a terminal, type `sudo nano /lib/systemd/system/buttonbox.service`
 3. Copy and adjust the following code into the text editor:
-`
+```
 [Unit]
 Description=Button Box Service
 After=multi-user.target
@@ -31,4 +31,4 @@ Restart=on-abort
 
 [Install]
 WantedBy=multi-user.target
-`
+```
