@@ -165,12 +165,12 @@ We can see that inside [this source file](https://github.com/jackdevonshire/Butt
 
 **Note:** When you want a user script to return a display message, it should always be in the "Off" action of a button configuration, this is because if it is in the "On" action, the message it returns will immediately be overridden with the default message when the "Off" action is triggered.
 
-### Screen Message Display Times
+### Custom Display Times
 Each button action has a `ScreenMessage` which is a list of four strings representing the four lines of the LCD display, you will have noticed the `ScreenDuration` field. This works exactly the same as the `ActionDuration` as explained in previous examples.
 
 When `ScreenDuration` is set to `null`, it will display on the screen indefinitely until another button press overrides the display message. On the other hand, when `ScreenDuration` is set to `0` for a specific action, the screen will immediately revert back to the `DefaultScreenMessage` for that configuration.
 
-### Requirements
+### Custom Requirements
 You will have noticed in the above example that each button has a `Requirements` field, usually this will be an empty list, but we can add requirements for a button to be activated. Here is an example for an abort mission button in Kerbal Space Program
 ```
 {
