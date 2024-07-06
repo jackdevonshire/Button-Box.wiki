@@ -83,6 +83,24 @@ The "Mode" type specifies that a button should switch the button box to using a 
 	"Off": null
 },
 ```
+
+## Type - Command
+
+This button type allows you to map a button press to a specific command prompt command. In the below example you can see this being used to open chrome to a specific website.
+```json
+{
+	"Reference": "BTN_4",
+	"On": null,
+	"Off": {
+		"Type": "Command",
+		"Action": "start chrome -o https://jackdevonshire.co.uk",
+		"ActionDuration": 0.5,
+		"Requirements": []
+	}
+},
+```
+
+
 ### Type - Keybind
 
 This is probably going to be the most used button type, but it allows mapping a button on the button box to a specific key press (pending support for multiple key presses)
