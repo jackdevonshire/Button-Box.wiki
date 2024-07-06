@@ -150,6 +150,8 @@ To stop the action, when the button is depressed or the switch is flicked back o
 
 To see a full list of the allowed key presses, [see this source code](https://github.com/learncodebygaming/pydirectinput/blob/master/pydirectinput/__init__.py) for the pydirectinput module, look for `KEYBOARD_MAPPING`.
 
+**Side Note:** when mapping buttons (not switches) that just press one keybind, it is usually best to map to the **Off** action, if the **Off** action is set to null, when the button is depressed, the display will immediately revert to the default screen message regardless of the **ScreenDuration** you have set up.
+
 ### Type - Method
 
 The "Method" button `Type` is the most complex of them. This allows you to create custom methods in Python, allowing you to run custom scripts or programs with the press of a button. It is a bit hard to explain in a wiki, but the source has a pretty good example of this button type. If we look at the example configuration
