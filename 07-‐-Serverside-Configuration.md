@@ -94,7 +94,6 @@ This button type allows you to map a button press to a specific command prompt c
 	"Off": {
 		"Type": "Command",
 		"Action": "start chrome -o https://jackdevonshire.co.uk",
-		"ActionDuration": 0.5,
 		"Requirements": []
 	}
 },
