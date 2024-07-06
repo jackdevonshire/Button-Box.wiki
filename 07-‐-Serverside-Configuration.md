@@ -146,6 +146,10 @@ Here we can see that when we press the button, or turn on the switch the "shift"
 
 To stop the action, when the button is depressed or the switch is flicked back off, the `ActionDuration` for the same key "shift" is set to zero, so that cancels the key press. Essentially `null` means "do something indefinitely" and `0` means "stop doing something" in the context of this configuration.
 
+**Multiple keypresses are supported**, simply separate the keys with a comma e.g `"Action": "ctrl,shift"`.
+
+To see a full list of the allowed key presses, [see this source code](https://github.com/learncodebygaming/pydirectinput/blob/master/pydirectinput/__init__.py) for the pydirectinput module, look for `KEYBOARD_MAPPING`.
+
 ### Type - Method
 
 The "Method" button `Type` is the most complex of them. This allows you to create custom methods in Python, allowing you to run custom scripts or programs with the press of a button. It is a bit hard to explain in a wiki, but the source has a pretty good example of this button type. If we look at the example configuration
