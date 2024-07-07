@@ -1,6 +1,6 @@
 ## Button Box Wiki
 
-[Introduction](https://github.com/jackdevonshire/Button-Box/wiki/Introduction)
+[Introduction](https://github.com/jackdevonshire/Button-Box/wiki)
 
 **Building**
 
