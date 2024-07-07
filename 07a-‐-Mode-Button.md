@@ -10,5 +10,5 @@ The "Mode" type specifies that we should cycle to the next available configurati
 		"Requirements": []
 	},
 	"Off": null
-},
+}
 ```
