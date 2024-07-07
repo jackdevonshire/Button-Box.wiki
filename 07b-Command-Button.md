@@ -11,5 +11,5 @@ This button type allows you to map a button press to a specific command prompt c
 		"Action": "start chrome -o https://jackdevonshire.co.uk",
 		"Requirements": []
 	}
-},
+}
 ```
