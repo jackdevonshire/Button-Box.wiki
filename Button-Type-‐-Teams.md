@@ -1,5 +1,3 @@
-## Type - Teams
-
 This button type allows you to map buttons to do specific actions in the Microsoft Teams desktop app. E.g.
 ```json
 {
