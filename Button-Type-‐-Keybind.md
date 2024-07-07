@@ -1,5 +1,3 @@
-## Button Type - Keybind
-
 This button type allows you to map a button to a specific keybind(s).
 
 Keypresses can be set to be held for as long or as short as you want. The following is an example of a basic button press (in this example we press CTRL+X)
