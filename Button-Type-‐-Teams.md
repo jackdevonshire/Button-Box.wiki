@@ -5,8 +5,7 @@ This button type allows you to map buttons to do specific actions in the Microso
 	"On": null,
 	"Off": {
 		"Type": "Teams",
-		"Action": "settings",
-		"Requirements": []
+		"Action": "settings"
 	}
 },
 ```
