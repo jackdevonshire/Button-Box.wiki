@@ -6,8 +6,7 @@ This button type allows you to map a button press to a specific command prompt c
 	"On": null,
 	"Off": {
 		"Type": "Command",
-		"Action": "start chrome -o https://jackdevonshire.co.uk",
-		"Requirements": []
+		"Action": "start chrome -o https://jackdevonshire.co.uk"
 	}
 }
 ```
