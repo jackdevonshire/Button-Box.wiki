@@ -14,8 +14,7 @@ Keypresses can be set to be held for as long or as short as you want. The follow
 			"ctrl X",
 			""
 		],
-		"ScreenDuration": 2,
-		"Requirements": []
+		"ScreenDuration": 2
 	},
 	"Off": null
 }
