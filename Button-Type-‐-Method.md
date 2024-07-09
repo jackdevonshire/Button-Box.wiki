@@ -5,8 +5,7 @@ The "Method" button `Type` is the most complex of them. This allows you to creat
 	"On": null,
 	"Off": {
 		"Type": "Method",
-		"Action": "show_time_example",
-		"Requirements": []
+		"Action": "show_time_example"
 	}
 }
 ```
