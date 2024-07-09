@@ -4,8 +4,7 @@ The "Mode" type specifies that we should cycle to the next available configurati
 {
 	"Reference": "BTN_1",
 	"On": {
-		"Type": "Mode",
-		"Requirements": []
+		"Type": "Mode"
 	},
 	"Off": null
 }
