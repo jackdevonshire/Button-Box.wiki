@@ -39,8 +39,7 @@ Here is an example push to talk button:
 			"",
 			""
 		],
-		"ScreenDuration": null,
-		"Requirements": []
+		"ScreenDuration": null
 	},
 	"Off": {
 		"Type": "Keybind",
@@ -52,8 +51,7 @@ Here is an example push to talk button:
 			"",
 			""
 		],
-		"ScreenDuration": 2,
-		"Requirements": []
+		"ScreenDuration": 2
 	}
 }
 ```
