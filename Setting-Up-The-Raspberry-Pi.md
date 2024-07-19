@@ -9,8 +9,12 @@ First things first, get your Raspberry Pi hooked up and turned on. You will want
 * Go to your Raspberry Pi preferences and enable the I2C interface
 * Whilst in the preferences, disable screen blanking
 
+## Download The Code
+Open a terminal and run `git clone https://github.com/jackdevonshire/Button-Box/`
+
 ## Python Setup
-Run the client/main.py code to determine if you need to import anything . If any modules are missing, open a terminal and type
+* Open the file browser and navigate to your username, and then the Button-Box directory.
+* Run the client/main.py code to determine if you need to import anything . If any modules are missing, open a terminal and type
 `python3 pip install MISSING_MODULE_NAME` or search the error in google for advice. I don't think anything needs installing, but I may be wrong.
 
 ## Make Script Start At Boot
@@ -26,7 +30,7 @@ After=multi-user.target
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/python /home/USERNAME/Desktop/client/main.py
+ExecStart=/usr/bin/python /home/USERNAME/Button-Box/client/main.py
 Restart=on-abort
 
 [Install]
