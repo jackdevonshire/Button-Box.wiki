@@ -19,6 +19,7 @@
 * [Button Type - Script](https://github.com/jackdevonshire/Button-Box/wiki/Button-Type-%E2%80%90-Script)
 * [Button Type - Command](https://github.com/jackdevonshire/Button-Box/wiki/Button-Type-%E2%80%90-Command)
 * [Button Type - Teams](https://github.com/jackdevonshire/Button-Box/wiki/Button-Type-%E2%80%90-Teams)
+* [Button Type - MSFlightSim](https://github.com/jackdevonshire/Button-Box/wiki/Button-Type-%E2%80%90-MSFlightSim)
 
 **Finishing Up**
 
