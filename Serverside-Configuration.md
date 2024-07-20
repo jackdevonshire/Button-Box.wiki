@@ -5,8 +5,8 @@ I've designed this to be as customisable as possible, which unfortunately sacrif
 Here's how the configuration generally looks
 ```json
 {
-	"AuthenticationToken": "TEST",
-	"Configurations": [
+        "ButtonBoxHostIP": "192.168.0.0",
+	"Configu rations": [
 		{
 			"Id": 1,
 			"Description": "Main Configuration",
@@ -31,7 +31,7 @@ Here's how the configuration generally looks
 }
 ```
 
-First let's double check that the `AuthenticationToken` matches the `AUTH_TOKEN` of the client configuration we setup earlier, if these don't match, the button box won' work.
+First let's make sure that the `ButtonBoxHostIP` is set to the correct IP, this should be the local IP address of your Raspberry Pi. When the button box first starts it will ask you to run the flask server on your local machine (the server code), which in turn sends an API request to the box giving it our local machines IP address so that they can both communicate with each other. If after running the server on your machine, the button box display doesn't change, you may have the wrong IP address.
 
 ## Setting Up A Configuration
 
