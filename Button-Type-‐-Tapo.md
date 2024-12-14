@@ -27,7 +27,7 @@ The current allowed `Action`'s are:
 
 ## Setup
 For this integration to work, you must ensure that you provide your Tapo app email address and password in the `Tapo` section of the integrations configuration, e.g.
-```
+```json
 "Integrations": {
 	"Tapo": {
 		"TapoAppEmail": "john@example.com",
