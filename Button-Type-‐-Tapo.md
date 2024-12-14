@@ -24,3 +24,14 @@ The current allowed `Action`'s are:
 * `on` - Turns the plug on
 * `off` - Turns the plug off
 * `get_status` - Displays whether the plug is on or off
+
+## Setup
+For this integration to work, you must ensure that you provide your Tapo app email address and password in the `Tapo` section of the integrations configuration, e.g.
+```
+"Integrations": {
+	"Tapo": {
+		"TapoAppEmail": "john@example.com",
+		"TapoAppPassword": "passwordhere"
+	}
+}
+```
