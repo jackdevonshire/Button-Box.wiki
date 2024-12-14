@@ -6,7 +6,13 @@ Here's how the configuration generally looks
 ```json
 {
         "ButtonBoxHostIP": "192.168.0.0",
-	"Configu rations": [
+	"Integrations": {
+		"Tapo": {
+			"TapoAppEmail": "tapoappemail",
+			"TapoAppPassword": "tapoapppassword"
+		}
+	},
+	"Configurations": [
 		{
 			"Id": 1,
 			"Description": "Main Configuration",
@@ -155,3 +161,8 @@ Here is a full example for the above requirement, where we can see the button fo
 	}
 }
 ```
+## Integrations
+Integrations allow for you to provide access details for any integrations the Button Box has. For example, you can provide it with the email address and password to the Tapo app, which will enable you to use the button box to control Tapo smart plugs.
+
+Current Integrations:
+* Tapo PXX Smart Plugs
