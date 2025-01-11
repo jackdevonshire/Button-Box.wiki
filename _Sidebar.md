@@ -23,6 +23,7 @@
 
 **Integration Buttons**
 * [Button Type - Tapo](https://github.com/jackdevonshire/Button-Box/wiki/Button-Type-%E2%80%90-Tapo)
+* [Button Type - Broadlink IR/RF Control](https://github.com/jackdevonshire/Button-Box/wiki/Button-Type-%E2%80%90-Broadlink)
 
 **Finishing Up**
 
