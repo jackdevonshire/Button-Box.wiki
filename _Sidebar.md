@@ -13,13 +13,7 @@
 
 **Configuration**
 
-[Serverside Configuration](https://github.com/jackdevonshire/Button-Box/wiki/Serverside-Configuration)
-* [Button Type - Mode](https://github.com/jackdevonshire/Button-Box/wiki/Button-Type-%E2%80%90-Mode)
-* [Button Type - Keybind](https://github.com/jackdevonshire/Button-Box/wiki/Button-Type-%E2%80%90-Keybind)
-* [Button Type - Script](https://github.com/jackdevonshire/Button-Box/wiki/Button-Type-%E2%80%90-Script)
-* [Button Type - Command](https://github.com/jackdevonshire/Button-Box/wiki/Button-Type-%E2%80%90-Command)
-* [Button Type - Teams](https://github.com/jackdevonshire/Button-Box/wiki/Button-Type-%E2%80%90-Teams)
-* [Button Type - MSFlightSim](https://github.com/jackdevonshire/Button-Box/wiki/Button-Type-%E2%80%90-MSFlightSim)
+[Admin Panel Setup (Coming Soon)](https://github.com/jackdevonshire/Button-Box/wiki/Admin-Panel-Setup)
 
 **Finishing Up**
 
