@@ -21,10 +21,6 @@
 * [Button Type - Teams](https://github.com/jackdevonshire/Button-Box/wiki/Button-Type-%E2%80%90-Teams)
 * [Button Type - MSFlightSim](https://github.com/jackdevonshire/Button-Box/wiki/Button-Type-%E2%80%90-MSFlightSim)
 
-**Integration Buttons**
-* [Button Type - Tapo](https://github.com/jackdevonshire/Button-Box/wiki/Button-Type-%E2%80%90-Tapo)
-* [Button Type - Broadlink IR/RF Control](https://github.com/jackdevonshire/Button-Box/wiki/Button-Type-%E2%80%90-Broadlink)
-
 **Finishing Up**
 
 [Getting It Working](https://github.com/jackdevonshire/Button-Box/wiki/Getting-It-Working)
